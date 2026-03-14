@@ -18,3 +18,35 @@ body {
   margin: 0 auto;
   padding: 24px 16px 40px;
 }
+
+.search-results-text {
+  margin: 0 0 12px;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.empty-state {
+  text-align: center;
+  color: #6b7280;
+  margin: 28px 0;
+}
+
+.category-title {
+  margin: 0 0 16px;
+  font-size: 1.5rem;
+}
+
+.empty-category {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+}
+
+.back-home-link {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #4f46e5;
+  font-weight: 600;
+}
