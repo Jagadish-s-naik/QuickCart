@@ -6,7 +6,7 @@ import '../styles/Header.css'
 
 function Header({ searchTerm, onSearchChange }) {
   const navigate = useNavigate()
-  const { getTotalItems, toggleCart } = useCart()
+  const { getTotalItems, toggleCart, theme, toggleTheme, wishlist } = useCart()
 
   const categories = [...new Set(products.map((product) => product.category))]
 
@@ -23,10 +23,16 @@ function Header({ searchTerm, onSearchChange }) {
             <h1 className="header-title">🛒 QuickCart</h1>
           </Link>
 
-          <button className="cart-icon-btn" onClick={toggleCart} aria-label="Open cart">
-            🛒
-            {getTotalItems() > 0 && <span className="cart-badge">{getTotalItems()}</span>}
-          </button>
+          <div className="header-actions">
+            <button className="theme-btn" onClick={toggleTheme} aria-label="Toggle theme">
+              {theme === 'light' ? '🌙' : '☀️'}
+            </button>
+
+            <button className="cart-icon-btn" onClick={toggleCart} aria-label="Open cart">
+              🛒
+              {getTotalItems() > 0 && <span className="cart-badge">{getTotalItems()}</span>}
+            </button>
+          </div>
         </div>
 
         <nav className="header-nav">
@@ -38,6 +44,9 @@ function Header({ searchTerm, onSearchChange }) {
               {category}
             </Link>
           ))}
+          <Link to="/wishlist" className="nav-link">
+            Wishlist ({wishlist.length})
+          </Link>
           <Link to="/cart" className="nav-link">
             Cart
           </Link>

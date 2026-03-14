@@ -82,7 +82,7 @@ function CartPage() {
               <Link to="/" className="continue-shopping-link">
                 Continue Shopping
               </Link>
-              <button className="checkout-btn">Checkout</button>
+              <Link to="/checkout" className="checkout-btn">Checkout</Link>
             </div>
           </div>
         </div>
