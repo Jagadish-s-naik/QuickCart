@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.search-results-text {
+  margin: 0 0 12px;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.empty-state {
+  text-align: center;
+  color: #6b7280;
+  margin: 28px 0;
+}
+
+.category-title {
+  margin: 0 0 16px;
+  font-size: 1.5rem;
+}
+
+.empty-category {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+}
+
+.back-home-link {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.products-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.sort-label {
+  font-weight: 600;
+}
+
+.sort-select {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: white;
+}
+
+.page-loading {
+  background: white;
+  border-radius: 10px;
+  padding: 24px;
+  text-align: center;
+}
+
+.checkout-content {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 20px;
+}
+
+.checkout-form {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  display: grid;
+  gap: 10px;
+}
+
+.checkout-form input {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 11px;
+}
+
+.checkout-items {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 16px;
+}
+
+.checkout-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+body.dark {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+body.dark .cart-page,
+body.dark .empty-category,
+body.dark .product-card,
+body.dark .checkout-form,
+body.dark .cart-summary,
+body.dark .page-loading {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+body.dark .sort-select,
+body.dark .checkout-form input,
+body.dark .search-input-wrapper {
+  background: #334155;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+
+@media (max-width: 768px) {
+  .checkout-content {
+    grid-template-columns: 1fr;
+  }
+}
